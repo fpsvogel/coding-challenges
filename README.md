@@ -8,9 +8,9 @@
 - [Holiday competitions](#holiday-competitions)
 - [Miscellaneous challenges outside the holiday season](#miscellaneous-challenges-outside-the-holiday-season)
 - [For a specific language](#for-a-specific-language)
-- [Engineering-oriented challenges](#engineering-oriented-challenges)
 - ["Build your own X"](#build-your-own-x)
 - [Competitive programming](#competitive-programming)
+- [Engineering-oriented challenges](#engineering-oriented-challenges)
 - [Code golf](#code-golf)
 - [Kata](#kata)
 - [Programming games](#programming-games)
@@ -61,17 +61,15 @@ For example:
   - [Rust Exercises](https://rust-exercises.com)
   - [Rust By Practice](https://practice-rust.beatai.org)
 
-## Engineering-oriented challenges
-
-- [Fly.io Gossip Glomers](https://fly.io/dist-sys/) distributed systems challenges
-- [Google Hashcode](https://github.com/pierreavn/google-hashcode-archive)
-
 ## "Build your own X"
+
+This is not an exhaustive list: the language-specific sections contain only resources that aren't already included in the huge lists.
 
 - [Build Your Own X From Scratch](https://build-your-own.org/) series
 - [500 Lines or Less](https://aosabook.org/en/#500lines)
-- [Build your own X](https://github.com/codecrafters-io/build-your-own-x)
-- [Project-based learning](https://github.com/practical-tutorials/project-based-learning)
+- Huge lists:
+  - [Build your own X](https://github.com/codecrafters-io/build-your-own-x)
+  - [Project-based learning](https://github.com/practical-tutorials/project-based-learning)
 - Ruby:
   - [Build a Database Server](https://technicaldeft.com/build-a-database-server)
   - [Rebuilding HTTP](https://noahgibbs.gumroad.com/l/rebuilding_http)
@@ -79,11 +77,17 @@ For example:
 - C:
   - [Text adventure](https://helderman.github.io/htpataic/htpataic01.html), see also [Knuth's C port of Colossal Cave Adventure](http://www.literateprogramming.com/adventure.pdf)
   - [C compiler](https://nostarch.com/writing-c-compiler)
-  - [Text editor](https://viewsourcecode.org/snaptoken/kilo)
-  - [SQLite clone](https://cstack.github.io/db_tutorial/)
-- Rust:
-  - [Text editor](https://philippflenker.com/hecto)
-  - [OS](https://os.phil-opp.com)
+
+<!-- Redis in Ruby: [Build Redis from scratch](https://www.build-redis-from-scratch.dev), [Build Your Own Fast, Persistent KV Store](https://dineshgowda.com/posts/build-your-own-persistent-kv-store/), [Build Your Own Redis (incomplete)](https://rohitpaulk.com/articles/redis-0), [Rebuilding Redis in Ruby (incomplete)](https://redis.pjam.me/) -->
+
+<!-- HTTP in Ruby: [Ruby HTTP server from the ground up](https://www.dmitry-ishkov.com/2021/07/ruby-http-server-from-ground-up.html), [Building a simple websockets server from scratch in Ruby](https://www.honeybadger.io/blog/building-a-simple-websockets-server-from-scratch-in-ruby/), [How to Build a Web App with and without Rails Libraries](https://shopify.engineering/building-web-app-ruby-rails), [a Reddit discussion with helpful comments](https://www.reddit.com/r/ruby/comments/vfc02l/newb_here_have_you_written_your_own_web_server) -->
+
+<!-- References for a possible "build your own Sidekiq":
+- [How Sidekiq Works](https://www.mikeperham.com/how-sidekiq-works/)
+- Redis-backed: [Resque](https://github.com/resque/resque), [Workerholic](https://github.com/workerholic/workerholic)
+- DB-backed: [SolidQueue](https://github.com/rails/solid_queue), [GoodJob](https://github.com/bensheldon/good_job), [DelayedJob](https://github.com/collectiveidea/delayed_job) (or [Delayed](https://github.com/betterment/delayed)), [Que](https://github.com/que-rb/que), [RocketJob](https://github.com/reidmorrison/rocketjob)
+- other: [Sucker Punch](https://github.com/brandonhilkert/sucker_punch) is built on [Concurrent Ruby](https://github.com/ruby-concurrency/concurrent-ruby)
+-->
 
 ## Competitive programming
 
@@ -100,6 +104,11 @@ See also: [DSA learning resources](https://codeberg.org/fpsvogel/learn-cs#data-s
 - [AtCoder](https://atcoder.jp/contests/archive?category=0&keyword=beginner+contest) starting with beginner contest 042 (earlier ones are in Japanese)
 - [CSES](https://cses.fi/problemset/)
 - [USACO Guide](https://usaco.guide/dashboard) and [resources](https://usaco.guide/general/resources-cp)
+
+## Engineering-oriented challenges
+
+- [Fly.io Gossip Glomers](https://fly.io/dist-sys/) distributed systems challenges
+- [Google Hashcode](https://github.com/pierreavn/google-hashcode-archive)
 
 ## Code golf
 
