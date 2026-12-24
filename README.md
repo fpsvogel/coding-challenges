@@ -93,6 +93,16 @@ Some good beginner guides on Reddit: [1](https://www.reddit.com/r/csMajors/comme
 
 See also: [DSA learning resources](https://codeberg.org/fpsvogel/learn-cs#data-structures-and-algorithms).
 
+- [Codeforces](https://codeforces.com)
+- [DMOJ](https://dmoj.ca)
+- [POJ](http://poj.org)
+- [SPOJ](https://spoj.com)
+- [UVa](https://onlinejudge.org)
+- [Kattis](https://open.kattis.com/)
+- [AtCoder](https://atcoder.jp/contests/archive?category=0&keyword=beginner+contest) starting with beginner contest 042 (earlier ones are in Japanese)
+- [CSES](https://cses.fi/problemset/)
+- [USACO Guide](https://usaco.guide/dashboard) and [resources](https://usaco.guide/general/resources-cp)
+
 ## Code golf
 
 - [code.golf](https://code.golf/)
