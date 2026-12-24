@@ -72,8 +72,6 @@ For example:
 - [500 Lines or Less](https://aosabook.org/en/#500lines)
 - [Build your own X](https://github.com/codecrafters-io/build-your-own-x)
 - [Project-based learning](https://github.com/practical-tutorials/project-based-learning)
-- [Coding Challenges](https://codingchallenges.fyi)
-- [Projectbook](https://projectbook.code.brettchalupa.com)
 - Ruby:
   - [Build a Database Server](https://technicaldeft.com/build-a-database-server)
   - [Rebuilding HTTP](https://noahgibbs.gumroad.com/l/rebuilding_http)
