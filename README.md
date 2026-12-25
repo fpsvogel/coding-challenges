@@ -2,7 +2,7 @@
 # Coding challenges
 
 <!-- omit in toc -->
-# Table of contents
+## Table of contents
 
 - [Algorithms / interview prep](#algorithms--interview-prep)
 - [Holiday competitions](#holiday-competitions)
@@ -56,6 +56,7 @@ For example:
   - [Ceilings](https://codeberg.org/pinjontall94/ceilings)
   - [C-lings](https://github.com/a-hariti/clings)
   - [CS50 problem sets (1-5)](https://cs50.harvard.edu/x/2024/psets/) and solutions: [1](https://github.com/BogdanOtava/CS50x), [2](https://github.com/kylekce/CS50x-2023), [3](https://github.com/VerisimilitudeX/CS50), [4](https://github.com/gionet/CS50-2023), [5](https://github.com/yasingunay/CS50x), [6](https://github.com/csfive/CS50x), [7](https://github.com/evieran/CS50-Solutions), [8](https://github.com/Aadv1k/cs50/tree/master/Introduction_To_Computer_Science), [9](https://github.com/uxdruh/cs50x-2024), [10](https://github.com/vncsmnl/CS50X)
+  - [Advent of Code CLI/runner written in C](https://github.com/breakthatbass/eggnog); I can't find any repos with solutions for all years, but probably there are repos with solutions for a specific year.
 - Rust:
   - [Rustlings](https://rustlings.rust-lang.org)
   - [Rust Exercises](https://rust-exercises.com)
@@ -77,6 +78,7 @@ This is not an exhaustive list: the language-specific sections contain only reso
 - C:
   - [Text adventure](https://helderman.github.io/htpataic/htpataic01.html), see also [Knuth's C port of Colossal Cave Adventure](http://www.literateprogramming.com/adventure.pdf)
   - [C compiler](https://nostarch.com/writing-c-compiler)
+  - [Writing a Simple Garbage Collector in C](https://maplant.com/2020-04-25-Writing-a-Simple-Garbage-Collector-in-C.html)
 
 <!-- Redis in Ruby: [Build Redis from scratch](https://www.build-redis-from-scratch.dev), [Build Your Own Fast, Persistent KV Store](https://dineshgowda.com/posts/build-your-own-persistent-kv-store/), [Build Your Own Redis (incomplete)](https://rohitpaulk.com/articles/redis-0), [Rebuilding Redis in Ruby (incomplete)](https://redis.pjam.me/) -->
 
