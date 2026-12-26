@@ -1,6 +1,12 @@
 <!-- omit in toc -->
 # Coding challenges
 
+I'm a fan of coding challenges because they are:
+
+- fun
+- an exercise in problem solving by hand-coding
+- a gateway into data structures and algorithms
+
 <!-- omit in toc -->
 ## Table of contents
 
