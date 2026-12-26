@@ -39,6 +39,7 @@ For LeetCode in particular, there are [many guides and problem sets](http://code
 - [Codewars](https://www.codewars.com/)
 - [hackattic](https://hackattic.com/challenges)
 - [Systems Check](https://systemscheck.dev)
+- [Synacor challenge](https://github.com/Aneurysm9/vm_challenge)
 
 ## For a specific language
 
@@ -129,6 +130,7 @@ Not as popular as they once were, but still may be worth checking out.
 - [cyber-dojo](https://cyber-dojo.org)
 - [CodeKata](http://codekata.com/)
 - [Coding Dojo](https://codingdojo.org/kata/)
+- [Clean Code Developer School](https://ccd-school.de/coding-dojo/)
 
 ## Programming games
 
